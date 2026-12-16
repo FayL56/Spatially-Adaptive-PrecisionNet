@@ -1,0 +1,23 @@
+{
+  "editing_only": true,
+  "training_launched": false,
+  "model_checks_executed": false,
+  "metadata_checks": {
+    "train_crops": 43860,
+    "train_sources": 2193,
+    "train_positions": 20,
+    "val_crops": 6075,
+    "val_sources": 243,
+    "selection_crops": 4860,
+    "heldout_crops": 1215,
+    "source_overlap": 0,
+    "all_referenced_images_exist": true
+  },
+  "backup_files": 164,
+  "backup_checksums_verified": true,
+  "backup_checkpoint_output_check": "NOT RUN; explicit prepare phase required",
+  "git": "not a git repository",
+  "initialization": "random",
+  "epochs": 300,
+  "learning_rate": 0.0001
+}

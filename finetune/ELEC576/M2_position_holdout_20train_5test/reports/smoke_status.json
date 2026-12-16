@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "fingerprint": "5d4eca4762ccd900c718b5febb8bcd57a56368bc6086b17368e81e17e286d181",
+  "optimizer_steps": 2,
+  "training_psf_ids": [
+    1,
+    2
+  ],
+  "heldout_optimizer_updates": 0,
+  "checkpoint_roundtrip_equal": true,
+  "smoke_weights_used_for_main_training": false
+}

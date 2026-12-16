@@ -1,0 +1,17 @@
+row,pick,Filename,source,row_col,heldout,depth_um,column,psnr,msssim
+1,,gt_spatial01_depth+000um_img2230.png,usaf_binary_img0008.png,"(1,1)",0,0,Input,13.063862031649155,0.7120873928070068
+1,,gt_spatial01_depth+000um_img2230.png,usaf_binary_img0008.png,"(1,1)",0,0,B0,10.600181458886409,0.6725214719772339
+1,,gt_spatial01_depth+000um_img2230.png,usaf_binary_img0008.png,"(1,1)",0,0,M2 PSF-conditioned (e216),13.976373793554393,0.9256035685539246
+1,,gt_spatial01_depth+000um_img2230.png,usaf_binary_img0008.png,"(1,1)",0,0,M1 50% depth mix (e44),21.36507313885201,0.9821628928184509
+2,,gt_spatial11_layer03_depth-100um_img2230.png,usaf_binary_img0008.png,"(3,1)",1,-100,Input,13.032248317599958,0.7338656187057495
+2,,gt_spatial11_layer03_depth-100um_img2230.png,usaf_binary_img0008.png,"(3,1)",1,-100,B0,19.990425973567636,0.9792211055755615
+2,,gt_spatial11_layer03_depth-100um_img2230.png,usaf_binary_img0008.png,"(3,1)",1,-100,M2 PSF-conditioned (e216),14.294847633020943,0.9140048027038574
+2,,gt_spatial11_layer03_depth-100um_img2230.png,usaf_binary_img0008.png,"(3,1)",1,-100,M1 50% depth mix (e44),19.71031114428747,0.9799593687057495
+3,,gt_spatial16_layer07_depth+100um_img2080.png,lenstissue_0069.png,"(4,1)",0,100,Input,15.941704329347623,0.6743015646934509
+3,,gt_spatial16_layer07_depth+100um_img2080.png,lenstissue_0069.png,"(4,1)",0,100,B0,29.311307736209557,0.9804450869560242
+3,,gt_spatial16_layer07_depth+100um_img2080.png,lenstissue_0069.png,"(4,1)",0,100,M2 PSF-conditioned (e216),22.241545954449467,0.8956812620162964
+3,,gt_spatial16_layer07_depth+100um_img2080.png,lenstissue_0069.png,"(4,1)",0,100,M1 50% depth mix (e44),29.407662843581214,0.9804707765579224
+4,,gt_spatial08_layer01_depth-200um_img0510.png,NHP_Loki2_0025.png,"(2,3)",0,-200,Input,24.109573899072355,0.7899118661880493
+4,,gt_spatial08_layer01_depth-200um_img0510.png,NHP_Loki2_0025.png,"(2,3)",0,-200,B0,16.50551810808133,0.9644202589988708
+4,,gt_spatial08_layer01_depth-200um_img0510.png,NHP_Loki2_0025.png,"(2,3)",0,-200,M2 PSF-conditioned (e216),25.325242113055225,0.8163156509399414
+4,,gt_spatial08_layer01_depth-200um_img0510.png,NHP_Loki2_0025.png,"(2,3)",0,-200,M1 50% depth mix (e44),35.53371022103405,0.9847331047058105

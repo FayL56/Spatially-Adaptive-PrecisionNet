@@ -1,0 +1,25 @@
+row,label,Filename,source,pos,heldout,depth_um,column,psnr,msssim
+1,"usaf_binary_img0008, corner (1,1), +0 µm",gt_spatial01_depth+000um_img2230.png,usaf_binary_img0008.png,"(1,1)",0,0,Input,13.063862031649155,0.7120873928070068
+1,"usaf_binary_img0008, corner (1,1), +0 µm",gt_spatial01_depth+000um_img2230.png,usaf_binary_img0008.png,"(1,1)",0,0,B0,10.600181458886409,0.6725214719772339
+1,"usaf_binary_img0008, corner (1,1), +0 µm",gt_spatial01_depth+000um_img2230.png,usaf_binary_img0008.png,"(1,1)",0,0,M2 PSF-conditioned,13.976373793554393,0.9256035685539246
+1,"usaf_binary_img0008, corner (1,1), +0 µm",gt_spatial01_depth+000um_img2230.png,usaf_binary_img0008.png,"(1,1)",0,0,M1 50% depth mix,21.36507313885201,0.9821628928184509
+2,"usaf_binary_img0008, held-out (3,1), +0 µm",gt_spatial11_depth+000um_img2230.png,usaf_binary_img0008.png,"(3,1)",1,0,Input,13.532557300451213,0.7674448490142822
+2,"usaf_binary_img0008, held-out (3,1), +0 µm",gt_spatial11_depth+000um_img2230.png,usaf_binary_img0008.png,"(3,1)",1,0,B0,20.215435773314965,0.9829186797142029
+2,"usaf_binary_img0008, held-out (3,1), +0 µm",gt_spatial11_depth+000um_img2230.png,usaf_binary_img0008.png,"(3,1)",1,0,M2 PSF-conditioned,21.059238935175536,0.9839682579040527
+2,"usaf_binary_img0008, held-out (3,1), +0 µm",gt_spatial11_depth+000um_img2230.png,usaf_binary_img0008.png,"(3,1)",1,0,M1 50% depth mix,22.12796328618176,0.986382246017456
+3,"usaf_binary_img0008, held-out (4,4), -100 µm",gt_spatial19_layer03_depth-100um_img2230.png,usaf_binary_img0008.png,"(4,4)",1,-100,Input,12.86540879051972,0.7248638868331909
+3,"usaf_binary_img0008, held-out (4,4), -100 µm",gt_spatial19_layer03_depth-100um_img2230.png,usaf_binary_img0008.png,"(4,4)",1,-100,B0,18.028246350548297,0.9723989367485046
+3,"usaf_binary_img0008, held-out (4,4), -100 µm",gt_spatial19_layer03_depth-100um_img2230.png,usaf_binary_img0008.png,"(4,4)",1,-100,M2 PSF-conditioned,13.81061832816342,0.914291262626648
+3,"usaf_binary_img0008, held-out (4,4), -100 µm",gt_spatial19_layer03_depth-100um_img2230.png,usaf_binary_img0008.png,"(4,4)",1,-100,M1 50% depth mix,19.319629645385934,0.9777920246124268
+4,"usaf_binary_img0008, held-out (2,5), +100 µm",gt_spatial10_layer07_depth+100um_img2230.png,usaf_binary_img0008.png,"(2,5)",1,100,Input,13.341601081250909,0.7545097470283508
+4,"usaf_binary_img0008, held-out (2,5), +100 µm",gt_spatial10_layer07_depth+100um_img2230.png,usaf_binary_img0008.png,"(2,5)",1,100,B0,20.464911148983113,0.9817065000534058
+4,"usaf_binary_img0008, held-out (2,5), +100 µm",gt_spatial10_layer07_depth+100um_img2230.png,usaf_binary_img0008.png,"(2,5)",1,100,M2 PSF-conditioned,17.86269320342395,0.9259184002876282
+4,"usaf_binary_img0008, held-out (2,5), +100 µm",gt_spatial10_layer07_depth+100um_img2230.png,usaf_binary_img0008.png,"(2,5)",1,100,M1 50% depth mix,18.032350976560764,0.9713743925094604
+5,"usaf_binary_img0008, held-out (5,2), +200 µm",gt_spatial22_layer09_depth+200um_img2230.png,usaf_binary_img0008.png,"(5,2)",1,200,Input,13.231967349089665,0.7377915382385254
+5,"usaf_binary_img0008, held-out (5,2), +200 µm",gt_spatial22_layer09_depth+200um_img2230.png,usaf_binary_img0008.png,"(5,2)",1,200,B0,16.13738156011906,0.9524737000465393
+5,"usaf_binary_img0008, held-out (5,2), +200 µm",gt_spatial22_layer09_depth+200um_img2230.png,usaf_binary_img0008.png,"(5,2)",1,200,M2 PSF-conditioned,13.68446944442767,0.852929413318634
+5,"usaf_binary_img0008, held-out (5,2), +200 µm",gt_spatial22_layer09_depth+200um_img2230.png,usaf_binary_img0008.png,"(5,2)",1,200,M1 50% depth mix,17.004117858069925,0.958410382270813
+6,"usaf_binary_img0008, centre (3,3), -200 µm",gt_spatial13_layer01_depth-200um_img2230.png,usaf_binary_img0008.png,"(3,3)",0,-200,Input,12.11579535143442,0.6556656956672668
+6,"usaf_binary_img0008, centre (3,3), -200 µm",gt_spatial13_layer01_depth-200um_img2230.png,usaf_binary_img0008.png,"(3,3)",0,-200,B0,20.4939357795605,0.983149528503418
+6,"usaf_binary_img0008, centre (3,3), -200 µm",gt_spatial13_layer01_depth-200um_img2230.png,usaf_binary_img0008.png,"(3,3)",0,-200,M2 PSF-conditioned,12.421218492333479,0.7650455236434937
+6,"usaf_binary_img0008, centre (3,3), -200 µm",gt_spatial13_layer01_depth-200um_img2230.png,usaf_binary_img0008.png,"(3,3)",0,-200,M1 50% depth mix,20.386986136308188,0.9837949275970459

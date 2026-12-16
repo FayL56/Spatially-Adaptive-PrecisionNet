@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "fingerprint": "5d4eca4762ccd900c718b5febb8bcd57a56368bc6086b17368e81e17e286d181",
+  "train": 43860,
+  "selection_val": 4860,
+  "all_val": 6075,
+  "backup_model_output_equal": true,
+  "all25_measured_psfs_verified": true
+}

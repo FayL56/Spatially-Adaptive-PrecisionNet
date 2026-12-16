@@ -1,0 +1,6 @@
+Model,Parameters,Status
+M2_holdout,1618646,Not benchmarked: live training on GPU0; avoid confounded timing
+B0,1608481,Not benchmarked: live training on GPU0; avoid confounded timing
+B1,1608481,Not benchmarked: live training on GPU0; avoid confounded timing
+M1,1696545,Not benchmarked: live training on GPU0; avoid confounded timing
+M2_original,1618646,Not benchmarked: live training on GPU0; avoid confounded timing

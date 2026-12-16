@@ -1,0 +1,55 @@
+Model: smoke | split: val | depth: 0.0 um | border: 0 px | crops: 50
+
+region    metric          n      mean    median  std_crops    std_pos   worst_pos
+center    psnr            2   37.3435   37.3435     4.3190     0.0000     37.3435
+center    msssim          2    0.9860    0.9860     0.0102     0.0000      0.9860
+center    psnr_in         2   14.8899   14.8899     1.2151     0.0000     14.8899
+center    psnr_gain       2   22.4536   22.4536     5.5341     0.0000     22.4536
+inner8    psnr           16   38.4295   38.1430     3.9654     0.6892     37.4339
+inner8    msssim         16    0.9864    0.9864     0.0077     0.0006      0.9854
+inner8    psnr_in        16   14.9254   14.8015     0.9708     0.3888     14.1955
+inner8    psnr_gain      16   23.5042   23.5007     4.8785     0.8973     22.1092
+outer16   psnr           32   36.6777   35.9548     5.4531     3.9732     23.1814
+outer16   msssim         32    0.9728    0.9817     0.0489     0.0451      0.8060
+outer16   psnr_in        32   16.3501   16.1759     1.7935     1.3119     15.2001
+outer16   psnr_gain      32   20.3276   18.7607     6.3328     4.0065      7.4554
+corners4  psnr            8   31.7946   32.8057     7.1770     5.9260     23.1814
+corners4  msssim          8    0.9315    0.9699     0.0885     0.0844      0.8060
+corners4  psnr_in         8   16.7427   16.2310     2.4979     2.4107     15.3776
+corners4  psnr_gain       8   15.0518   13.7229     7.3244     5.1733      7.4554
+edges12   psnr           24   38.3054   37.8348     3.6529     0.6231     37.1310
+edges12   msssim         24    0.9865    0.9865     0.0072     0.0008      0.9850
+edges12   psnr_in        24   16.2192   16.1759     1.5379     0.8291     15.2001
+edges12   psnr_gain      24   22.0862   21.9392     4.9818     1.0465     20.7398
+all25     psnr           50   37.2649   35.9548     4.9674     3.2692     23.1814
+all25     msssim         50    0.9777    0.9817     0.0397     0.0363      0.8060
+all25     psnr_in        50   15.8358   15.7351     1.6834     1.2688     14.1955
+all25     psnr_gain      50   21.4291   19.7798     5.9602     3.5434      7.4554
+
+Paired deltas (center minus ring), per source image; mean [95% bootstrap CI], median:
+  psnr (n=2 images, 0 incomplete dropped)
+    center_minus_inner8     -1.0861 [ -1.8018,  -0.3703]  median  -1.0861
+    center_minus_outer16     0.6658 [  0.1566,   1.1750]  median   0.6658
+    center_minus_corners4    5.5489 [  4.6301,   6.4678]  median   5.5489
+    center_minus_edges12    -0.9619 [ -1.3346,  -0.5893]  median  -0.9619
+  msssim (n=2 images, 0 incomplete dropped)
+    center_minus_inner8     -0.0004 [ -0.0006,  -0.0001]  median  -0.0004
+    center_minus_outer16     0.0133 [  0.0081,   0.0184]  median   0.0133
+    center_minus_corners4    0.0545 [  0.0331,   0.0759]  median   0.0545
+    center_minus_edges12    -0.0005 [ -0.0007,  -0.0003]  median  -0.0005
+  ssim (n=2 images, 0 incomplete dropped)
+    center_minus_inner8     -0.0006 [ -0.0014,   0.0002]  median  -0.0006
+    center_minus_outer16     0.0114 [  0.0055,   0.0172]  median   0.0114
+    center_minus_corners4    0.0485 [  0.0255,   0.0716]  median   0.0485
+    center_minus_edges12    -0.0010 [ -0.0011,  -0.0009]  median  -0.0010
+  psnr_gain (n=2 images, 0 incomplete dropped)
+    center_minus_inner8     -1.0506 [ -1.7657,  -0.3354]  median  -1.0506
+    center_minus_outer16     2.1260 [  1.3237,   2.9284]  median   2.1260
+    center_minus_corners4    7.4018 [  6.4280,   8.3756]  median   7.4018
+    center_minus_edges12     0.3674 [ -0.3778,   1.1126]  median   0.3674
+
+Uniformity across the 25 position means:
+  psnr      std 3.2692  range 16.2410  worst [1, 1]  best [4, 1]
+  msssim    std 0.0363  range 0.1823  worst [1, 1]  best [5, 5]
+  ssim      std 0.0309  range 0.1554  worst [1, 1]  best [5, 5]
+  psnr_gain std 3.5434  range 17.0528  worst [1, 1]  best [3, 2]

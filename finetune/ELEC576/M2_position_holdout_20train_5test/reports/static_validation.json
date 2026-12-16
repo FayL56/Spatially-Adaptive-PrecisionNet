@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "python38_syntax_checked": [
+    "evaluate_M2_position_holdout.py",
+    "holdout_common.py",
+    "plot_M2_position_holdout.py",
+    "training_M2_position_holdout.py"
+  ],
+  "initialization": "random",
+  "checkpoint_loaded_for_initialization": false,
+  "epochs": 300,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam; one parameter group",
+  "device": "cuda:0 (physical GPU0 UUID pinned)",
+  "original_backup_hashes_verified": 164,
+  "protected_inputs_unchanged": true,
+  "training_launched": false,
+  "evaluation_launched": false,
+  "model_checks_executed": false,
+  "runtime_checks_deferred": [
+    "backup checkpoint output equality",
+    "PSF raw array/centering verification",
+    "zero-gate identity against fresh random backbone",
+    "gradient/checkpoint smoke test"
+  ]
+}

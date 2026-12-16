@@ -1,0 +1,104 @@
+[
+  {
+    "path": "calibration_infocus.npz",
+    "sha256": "c8ee1cdf9591dc01099fdc81c905788258931c3f2847755bea81e73f5a778dea",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "export_psf_calibration.py",
+    "sha256": "b01846ee347d1306efac5a19083f2d4db90532102c6a7c7a760badda746c6dd5",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "method2_data.py",
+    "sha256": "41998521cc76e950b2690ebe788117ae33d9d29e3713cf41f3cd1eec860c833e",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "method2_evaluate.py",
+    "sha256": "9d6728881efb4d208df509eb325df0ccfbee88272100fc0029df27d8b5fe7d70",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "method2_infer.py",
+    "sha256": "06ed431a55d3313854fdd0e8ab4436035f1c9d18855b1a6419539f8efa4a8858",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "method2_metrics.py",
+    "sha256": "e833ac0a6888ab3fd7414298e5c6dd3f1b08678033f1d7c3c41a8c3dc2235e68",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "method2_model.py",
+    "sha256": "fce7c99fed79c2377e9e7b1612f78564c0632c8e5a2041eda01eef0bc5d0864e",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "method2_sanity.py",
+    "sha256": "cafc58afa463c2878eaf0f78c8dd0b6da0e404ade7cd7ed836ac9c64120badba",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "models/psf_adaptive.py",
+    "sha256": "3198139e3ffb61073bbebeda38d0f144e198a36018559bf8db244d676c832578",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "models/resunet_coordconv.py",
+    "sha256": "c4d75dc23c922ac66e5ad51c07b5c747c504f9b8da88b54e4f57d25cfcf2720c",
+    "existing_sha256": "c4d75dc23c922ac66e5ad51c07b5c747c504f9b8da88b54e4f57d25cfcf2720c",
+    "action": "verify"
+  },
+  {
+    "path": "models/resunet_vb2.py",
+    "sha256": "d928c439f2f1a533e9f3c5202708b43646965cd489ea81778cdb834a7a3dbfa6",
+    "existing_sha256": "7293dc1047e000c20282289347d5c37f321f201c2b2696439754ee0a947e0b34",
+    "action": "install"
+  },
+  {
+    "path": "plot_psf_conditioning.py",
+    "sha256": "a7e8e4d86d5459e61a6919c6263b10cce42d74162c4b1963a70c03c2025b8f86",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "psf_calibration.py",
+    "sha256": "4e7e584b3ce2d8dbb4fc0a1ffd040376d1f3efe8a83786480792c5bf104e39f3",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "README_METHOD2.txt",
+    "sha256": "8e1b979f276de73ab59a282aa58b06ff7255d0b60101c2c1691a309aaff7b6e8",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "requirements_method2.txt",
+    "sha256": "7314cc29cd613aaedb1215e4b9d38eeb2439eb711a572f33df4267c54ea78c64",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "spatial_forward_prototype.py",
+    "sha256": "2a979eb74d77b1533241df508b6c94ca0d888729759aa2d61d3c97af19aee15b",
+    "existing_sha256": null,
+    "action": "install"
+  },
+  {
+    "path": "training_cuda1.py",
+    "sha256": "6b5f1d148775a3c7b7b9f6693d890907791cda6a84b59cd6fe50292b0b03c33e",
+    "existing_sha256": "a40f1be39a286df13dc226d46e078d807dfa45aae969f2793a68f466c978e749",
+    "action": "install"
+  }
+]

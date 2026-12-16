@@ -1,0 +1,11 @@
+{
+  "initialization": "random",
+  "seed": 0,
+  "checkpoint_loaded": null,
+  "missing_checkpoint_keys": [],
+  "unexpected_checkpoint_keys": [],
+  "backbone_weights_loaded_from_B0": false,
+  "resume_from_prior_M2": false,
+  "zero_gate_identity_reference": "same freshly randomized backbone",
+  "max_initial_output_delta_vs_random_backbone": 0.0
+}

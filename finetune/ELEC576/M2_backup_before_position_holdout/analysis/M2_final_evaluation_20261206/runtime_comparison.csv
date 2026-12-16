@@ -1,0 +1,5 @@
+Model,Parameters,Device,GPU,Input,Precision,Warmup,Repeats,Scope,Conditioning,Status,Median_ms,FPS,Peak_GiB
+B0,1608481,cuda:0,NVIDIA GeForce RTX 4090,1x1x3072x3072,float32,3,10,network forward incl condition encoder; excludes I/O and condition construction,none,ok,209.09280000000763,4.782565444625369,3.4241104125976562
+B1,1608481,cuda:0,NVIDIA GeForce RTX 4090,1x1x3072x3072,float32,3,10,network forward incl condition encoder; excludes I/O and condition construction,none,ok,208.68749999999636,4.791853848457706,3.4241104125976562
+M1,1696545,cuda:0,NVIDIA GeForce RTX 4090,1x1x3072x3072,float32,3,10,network forward incl condition encoder; excludes I/O and condition construction,constant center-PSF context: execution benchmark only; full-FOV affine not available,ok,221.61579999999503,4.512313652727028,3.986940383911133
+M2,1618646,cuda:0,NVIDIA GeForce RTX 4090,1x1x3072x3072,float32,3,10,network forward incl condition encoder; excludes I/O and condition construction,constant center-PSF context: execution benchmark only; full-FOV affine not available,ok,214.09620000000018,4.670797519993345,3.424532413482666

@@ -1,0 +1,47 @@
+Strategy 1 evaluation: 6075 crops, 243 source images (val_infocus.csv)
+
+Models:
+  B0         backbone  1608481 params  baseline checkpoint
+  M2_e216    M2        1618646 params  M2
+
+Mean PSNR (dB) / MS-SSIM / share of crops with MS-SSIM < 0.8
+  region                        B0               M2_e216
+  corner_11     23.87 0.7473  35.0%    29.63 0.9625   0.4%
+  corner_15     28.67 0.9548   0.0%    30.70 0.9748   0.4%
+  corner_51     28.37 0.9467   0.0%    30.21 0.9719   0.0%
+  corner_55     30.19 0.9779   0.4%    31.34 0.9840   0.0%
+  corners4      27.77 0.9067   8.8%    30.47 0.9733   0.2%
+  seen20        29.46 0.9578   1.8%    30.55 0.9736   0.1%
+  unseen5       29.94 0.9718   0.1%    28.81 0.9509   0.3%
+  center        29.83 0.9699   0.0%    30.38 0.9720   0.4%
+  all25         29.56 0.9606   1.4%    30.20 0.9691   0.2%
+
+Worst position: B0 (1,1) 23.87 dB, M2_e216 (1,3) 28.41 dB
+
+Failures (MS-SSIM < 0.8) at each corner vs B0: model fails / B0 fails, rescued, broken
+  corner_11: M2_e216 1/85, +84 -0
+  corner_15: M2_e216 1/0, +0 -1
+  corner_51: M2_e216 0/0, +0 -0
+  corner_55: M2_e216 0/1, +1 -0
+
+Paired differences per source image: mean [95% CI], share of images better
+  corner_11
+    M2_e216 - B0         PSNR  +5.762 dB [ +4.995,  +6.500]  86% | MS-SSIM  +0.2152 [ +0.1856,  +0.2450]  99%
+  corner_15
+    M2_e216 - B0         PSNR  +2.033 dB [ +1.374,  +2.747]  74% | MS-SSIM  +0.0200 [ +0.0170,  +0.0234]  90%
+  corner_51
+    M2_e216 - B0         PSNR  +1.833 dB [ +1.152,  +2.472]  74% | MS-SSIM  +0.0251 [ +0.0212,  +0.0296]  92%
+  corner_55
+    M2_e216 - B0         PSNR  +1.150 dB [ +0.464,  +1.862]  61% | MS-SSIM  +0.0062 [ +0.0042,  +0.0084]  74%
+  corners4
+    M2_e216 - B0         PSNR  +2.695 dB [ +2.141,  +3.215]  79% | MS-SSIM  +0.0666 [ +0.0579,  +0.0754]  99%
+  seen20
+    M2_e216 - B0         PSNR  +1.087 dB [ +0.574,  +1.585]  72% | MS-SSIM  +0.0158 [ +0.0135,  +0.0183]  92%
+  unseen5
+    M2_e216 - B0         PSNR  -1.125 dB [ -1.656,  -0.548]  30% | MS-SSIM  -0.0210 [ -0.0248,  -0.0172]  20%
+  center
+    M2_e216 - B0         PSNR  +0.550 dB [ -0.059,  +1.186]  56% | MS-SSIM  +0.0021 [ +0.0000,  +0.0040]  72%
+  all25
+    M2_e216 - B0         PSNR  +0.645 dB [ +0.119,  +1.154]  59% | MS-SSIM  +0.0084 [ +0.0068,  +0.0102]  91%
+
+Note: held-out (unseen5) positions were never used to train the conditioning, but the B0 backbone saw all 25 PSFs during its original training (without position input).

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Training data
+data/
+datasets/
+
+# Model checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Training logs
+logs/
+wandb/
+runs/
+
+# System and credentials
+.DS_Store
+Thumbs.db
+.env

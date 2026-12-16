@@ -1,0 +1,49 @@
+Strategy 1 evaluation: 4617 crops, 243 source images (val_depths.csv, Depth_um == -150)
+
+Models:
+  B0         backbone  1608481 params  baseline checkpoint
+  M1_INFOCUS_JIT_e94 M1        1696545 params  extra
+  M1_MIX50_JIT_e44 M1        1696545 params  extra
+  M2_e100    M2        1618646 params  M2
+
+Mean PSNR (dB) / MS-SSIM / share of crops with MS-SSIM < 0.8
+  region                        B0    M1_INFOCUS_JIT_e94      M1_MIX50_JIT_e44               M2_e100
+  corner_55     30.23 0.9764   0.4%    30.04 0.9724   0.0%    30.77 0.9792   0.0%    29.22 0.9601   0.4%
+  corners4      30.23 0.9764   0.4%    30.04 0.9724   0.0%    30.77 0.9792   0.0%    29.22 0.9601   0.4%
+  seen20        29.77 0.9705   0.1%    28.34 0.9497   0.6%    29.90 0.9723   0.0%    27.97 0.9346   5.8%
+  unseen5       30.07 0.9729   0.0%    28.43 0.9513   0.3%    29.80 0.9697   0.1%    27.79 0.9336   4.3%
+  center        29.73 0.9683   0.0%    28.46 0.9478   0.0%    29.85 0.9700   0.0%    27.46 0.9261   0.4%
+  all25         29.82 0.9709   0.1%    28.35 0.9499   0.6%    29.88 0.9719   0.0%    27.94 0.9345   5.6%
+
+Worst position: B0 (2,3) 29.27 dB, M1_INFOCUS_JIT_e94 (2,2) 27.25 dB, M1_MIX50_JIT_e44 (2,3) 29.28 dB, M2_e100 (2,2) 26.51 dB
+
+Failures (MS-SSIM < 0.8) at each corner vs B0: model fails / B0 fails, rescued, broken
+  corner_55: M1_INFOCUS_JIT_e94 0/1, +1 -0; M1_MIX50_JIT_e44 0/1, +1 -0; M2_e100 1/1, +0 -0
+
+Paired differences per source image: mean [95% CI], share of images better
+  corner_55
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -0.184 dB [ -0.596,  +0.225]  43% | MS-SSIM  -0.0040 [ -0.0057,  -0.0022]  35%
+    M1_MIX50_JIT_e44 - B0 PSNR  +0.544 dB [ +0.171,  +0.970]  67% | MS-SSIM  +0.0028 [ +0.0018,  +0.0039]  82%
+    M2_e100 - B0         PSNR  -1.011 dB [ -1.709,  -0.311]  33% | MS-SSIM  -0.0164 [ -0.0204,  -0.0126]  28%
+  corners4
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -0.184 dB [ -0.592,  +0.195]  43% | MS-SSIM  -0.0040 [ -0.0057,  -0.0022]  35%
+    M1_MIX50_JIT_e44 - B0 PSNR  +0.544 dB [ +0.189,  +0.970]  67% | MS-SSIM  +0.0028 [ +0.0018,  +0.0039]  82%
+    M2_e100 - B0         PSNR  -1.011 dB [ -1.708,  -0.291]  33% | MS-SSIM  -0.0164 [ -0.0205,  -0.0124]  28%
+  seen20
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -1.435 dB [ -1.705,  -1.162]  24% | MS-SSIM  -0.0208 [ -0.0238,  -0.0179]  14%
+    M1_MIX50_JIT_e44 - B0 PSNR  +0.121 dB [ -0.141,  +0.391]  66% | MS-SSIM  +0.0018 [ +0.0010,  +0.0027]  85%
+    M2_e100 - B0         PSNR  -1.808 dB [ -2.378,  -1.214]  26% | MS-SSIM  -0.0358 [ -0.0410,  -0.0307]  10%
+  unseen5
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -1.645 dB [ -1.962,  -1.315]  26% | MS-SSIM  -0.0216 [ -0.0252,  -0.0181]  14%
+    M1_MIX50_JIT_e44 - B0 PSNR  -0.273 dB [ -0.532,  +0.001]  42% | MS-SSIM  -0.0032 [ -0.0042,  -0.0022]  36%
+    M2_e100 - B0         PSNR  -2.289 dB [ -2.881,  -1.638]  25% | MS-SSIM  -0.0393 [ -0.0446,  -0.0339]   7%
+  center
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -1.267 dB [ -1.707,  -0.842]  30% | MS-SSIM  -0.0205 [ -0.0235,  -0.0176]  11%
+    M1_MIX50_JIT_e44 - B0 PSNR  +0.122 dB [ -0.275,  +0.525]  62% | MS-SSIM  +0.0017 [ +0.0002,  +0.0033]  75%
+    M2_e100 - B0         PSNR  -2.272 dB [ -3.023,  -1.584]  28% | MS-SSIM  -0.0422 [ -0.0474,  -0.0372]   7%
+  all25
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -1.468 dB [ -1.725,  -1.196]  24% | MS-SSIM  -0.0209 [ -0.0241,  -0.0180]  15%
+    M1_MIX50_JIT_e44 - B0 PSNR  +0.059 dB [ -0.193,  +0.301]  56% | MS-SSIM  +0.0010 [ +0.0002,  +0.0019]  72%
+    M2_e100 - B0         PSNR  -1.884 dB [ -2.427,  -1.313]  25% | MS-SSIM  -0.0364 [ -0.0415,  -0.0314]   9%
+
+Note: held-out (unseen5) positions were never used to train the conditioning, but the B0 backbone saw all 25 PSFs during its original training (without position input).

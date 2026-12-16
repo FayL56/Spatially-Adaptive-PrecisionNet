@@ -1,0 +1,30 @@
+{
+  "reference": "B0",
+  "corner_quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "other_positions_median": [
+    [
+      3,
+      3
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "filenames": [
+    "gt_spatial01_depth+000um_img1790.png",
+    "gt_spatial01_depth+000um_img1160.png",
+    "gt_spatial01_depth+000um_img0530.png",
+    "gt_spatial13_depth+000um_img1290.png",
+    "gt_spatial03_depth+000um_img1890.png",
+    "gt_spatial19_depth+000um_img0780.png"
+  ]
+}

@@ -1,0 +1,27 @@
+Strategy 1 manifests (seed 0, extra_frac 0.00)
+Held-out positions (row,col), dropped from training: [(1, 3), (3, 1), (2, 5), (5, 2), (4, 4)]
+
+train_manifest.csv: 43860 crops
+  infocus 0 um, 20 seen positions: 43860
+  full, other depths:              0 (0.0%)
+  full pool after exclusions:      239037 (dropped 0 um and stack-layer-5 crops)
+
+Other-depth crops by depth (positions available):
+   -200 um:     0 crops over  0 positions
+   -150 um:     0 crops over  0 positions
+   -100 um:     0 crops over  0 positions
+    -50 um:     0 crops over  0 positions
+    +50 um:     0 crops over  0 positions
+   +100 um:     0 crops over  0 positions
+   +150 um:     0 crops over  0 positions
+   +200 um:     0 crops over  0 positions
+
+val_infocus.csv: 6075 crops (243 source images x 25 positions)
+val_depths.csv:  40581 crops (9 depths)
+
+Training crops per grid position (all depths):
+    2193   2193     --   2193   2193
+    2193   2193   2193   2193     --
+      --   2193   2193   2193   2193
+    2193   2193   2193     --   2193
+    2193     --   2193   2193   2193

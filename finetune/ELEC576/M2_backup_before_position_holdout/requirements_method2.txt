@@ -1,0 +1,7 @@
+torch>=2.0
+numpy
+Pillow
+einops
+matplotlib>=3.3
+# Optional only for re-exporting the original MATLAB calibration:
+# scipy

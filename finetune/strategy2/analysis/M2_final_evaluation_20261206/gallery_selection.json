@@ -1,0 +1,22 @@
+[
+  [
+    "corner_delta_quantile_0.5",
+    "gt_spatial01_depth+000um_img0610.png"
+  ],
+  [
+    "corner_delta_quantile_0.9",
+    "gt_spatial01_depth+000um_img1250.png"
+  ],
+  [
+    "corner_delta_quantile_0.1",
+    "gt_spatial01_depth+000um_img2300.png"
+  ],
+  [
+    "center",
+    "gt_spatial13_depth+000um_img1330.png"
+  ],
+  [
+    "protocol_holdout_1_3",
+    "gt_spatial03_depth+000um_img0140.png"
+  ]
+]

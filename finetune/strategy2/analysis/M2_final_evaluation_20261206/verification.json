@@ -1,0 +1,11 @@
+{
+  "protected_files_unchanged": true,
+  "validation_crops": 6075,
+  "sources": 243,
+  "positions": 25,
+  "border": 0,
+  "depth_um": 0,
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 0,
+  "device": "cuda:0"
+}

@@ -1,0 +1,35 @@
+Strategy 1 evaluation: 5346 crops, 243 source images (val_depths.csv, Depth_um == -50)
+
+Models:
+  B0         backbone  1608481 params  baseline checkpoint
+  M1_INFOCUS_JIT_e94 M1        1696545 params  extra
+
+Mean PSNR (dB) / MS-SSIM / share of crops with MS-SSIM < 0.8
+  region                        B0    M1_INFOCUS_JIT_e94
+  corner_55     30.45 0.9780   0.4%    30.21 0.9804   0.0%
+  corners4      30.45 0.9780   0.4%    30.21 0.9804   0.0%
+  seen20        29.79 0.9707   0.0%    29.45 0.9693   0.0%
+  unseen5       30.02 0.9718   0.0%    29.60 0.9680   0.0%
+  center        29.61 0.9689   0.0%    28.84 0.9648   0.0%
+  all25         29.85 0.9710   0.0%    29.49 0.9690   0.0%
+
+Worst position: B0 (1,2) 29.36 dB, M1_INFOCUS_JIT_e94 (3,3) 28.84 dB
+
+Failures (MS-SSIM < 0.8) at each corner vs B0: model fails / B0 fails, rescued, broken
+  corner_55: M1_INFOCUS_JIT_e94 0/1, +1 -0
+
+Paired differences per source image: mean [95% CI], share of images better
+  corner_55
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -0.238 dB [ -0.644,  +0.131]  42% | MS-SSIM  +0.0024 [ +0.0008,  +0.0042]  54%
+  corners4
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -0.238 dB [ -0.635,  +0.159]  42% | MS-SSIM  +0.0024 [ +0.0007,  +0.0042]  54%
+  seen20
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -0.342 dB [ -0.585,  -0.098]  38% | MS-SSIM  -0.0015 [ -0.0025,  -0.0005]  55%
+  unseen5
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -0.417 dB [ -0.658,  -0.175]  35% | MS-SSIM  -0.0038 [ -0.0050,  -0.0027]  41%
+  center
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -0.771 dB [ -1.173,  -0.347]  35% | MS-SSIM  -0.0042 [ -0.0062,  -0.0022]  40%
+  all25
+    M1_INFOCUS_JIT_e94 - B0 PSNR  -0.359 dB [ -0.585,  -0.138]  36% | MS-SSIM  -0.0020 [ -0.0030,  -0.0009]  51%
+
+Note: held-out (unseen5) positions were never used to train the conditioning, but the B0 backbone saw all 25 PSFs during its original training (without position input).

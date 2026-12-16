@@ -1,0 +1,701 @@
+[
+  {
+    "mat_file": "psf_depth_02.mat",
+    "depth_um": [
+      -50,
+      0,
+      50
+    ],
+    "source_depth_indices_matlab_1based": [
+      4,
+      5,
+      6
+    ],
+    "preview_files": [
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_03.mat",
+    "depth_um": [
+      -100,
+      -50,
+      0,
+      50,
+      100
+    ],
+    "source_depth_indices_matlab_1based": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "preview_files": [
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_04.mat",
+    "depth_um": [
+      -150,
+      -100,
+      -50,
+      0,
+      50
+    ],
+    "source_depth_indices_matlab_1based": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "preview_files": [
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_06.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_07.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_08.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_09.mat",
+    "depth_um": [
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100
+    ],
+    "source_depth_indices_matlab_1based": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "preview_files": [
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_10.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_11.mat",
+    "depth_um": [
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_12.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_13.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_14.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_15.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_16.mat",
+    "depth_um": [
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_17.mat",
+    "depth_um": [
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_18.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_19.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_20.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_22.mat",
+    "depth_um": [
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_23.mat",
+    "depth_um": [
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "source_depth_indices_matlab_1based": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "preview_files": [
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png",
+      "psf_08_z+200um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_24.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png"
+    ]
+  },
+  {
+    "mat_file": "psf_depth_25.mat",
+    "depth_um": [
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150
+    ],
+    "source_depth_indices_matlab_1based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "preview_files": [
+      "psf_00_z-200um_centered.png",
+      "psf_01_z-150um_centered.png",
+      "psf_02_z-100um_centered.png",
+      "psf_03_z-050um_centered.png",
+      "psf_04_z+000um_centered.png",
+      "psf_05_z+050um_centered.png",
+      "psf_06_z+100um_centered.png",
+      "psf_07_z+150um_centered.png"
+    ]
+  }
+]

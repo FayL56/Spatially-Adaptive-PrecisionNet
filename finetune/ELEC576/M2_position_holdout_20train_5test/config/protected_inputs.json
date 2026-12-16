@@ -1,0 +1,12 @@
+{
+  "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\forwardModel\\Training_Data\\ELEC576_realPSF_center_infocus_coordinate\\dataset_metadata.csv": "7955dbd672c3d2da01c2d5a4cdb2ecd3d2b9b2493717fe75292987f90a6d974c",
+  "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\ELEC576\\manifests\\val_infocus.csv": "346a971bdd01702bce2600a7b0b22ea4715f846252b563f15bf058e30c9c7df9",
+  "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\ELEC576\\manifests\\data_roots.json": "a981562674df852b5237064e0721275252e4342d66b69b1aabbae543409af0bc",
+  "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\strategy2\\calibration_infocus.npz": "c8ee1cdf9591dc01099fdc81c905788258931c3f2847755bea81e73f5a778dea",
+  "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\strategy2\\saved_data\\method2_adaptive_new\\args.json": "6484111e2d5d031d9e1e3ad2c6191d312dc9d9f69751ea2ceb15fdefe1a59cae",
+  "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\finetune\\saved_data\\finetuned_20261030_probe3\\model.pt": "2a9a4cf948444caa53f03d0ece4d10f63c40afbd65d3b783af905ad84fe1cd4a",
+  "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\ELEC576\\M2_position_holdout_20train_5test\\manifests\\train_infocus_20positions.csv": "321260aa4bb120766c08de737eacc7744bb397d0f8eaf9b98352851a797798e1",
+  "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\ELEC576\\runs\\b1_mix50\\best_model.pt": "bf0624bb196264d3bd5baf483f59d688c3c0a7052fc24fc4d0dc7deb5c177894",
+  "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\ELEC576\\runs\\m1_mix50_jit\\best_model.pt": "b0afc42731695c9539cceb112efe2317f00155c1d4f9232bc39694506533c646",
+  "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\strategy2\\saved_data\\method2_adaptive_new\\model.pt": "fbc585d712e6f0228c1983e082e501ec06c7f4e883b5bda25cde3e40510f1a3e"
+}

@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "fingerprint": "5d4eca4762ccd900c718b5febb8bcd57a56368bc6086b17368e81e17e286d181",
+  "training_complete_at_snapshot": false,
+  "training_completed_epochs": 297,
+  "selected_epoch": 297,
+  "validation_samples": 6075,
+  "recomputed_seen_val_loss": 0.010689102645399379,
+  "snapshot_sha256": "5d988adbf777037c9b8ca1640bcd10be5ea9b4c392a6ad2892f08e2a5325b360",
+  "reference_hashes": {
+    "M2_holdout": "5d988adbf777037c9b8ca1640bcd10be5ea9b4c392a6ad2892f08e2a5325b360",
+    "B0": "2a9a4cf948444caa53f03d0ece4d10f63c40afbd65d3b783af905ad84fe1cd4a",
+    "B1": "bf0624bb196264d3bd5baf483f59d688c3c0a7052fc24fc4d0dc7deb5c177894",
+    "M1": "b0afc42731695c9539cceb112efe2317f00155c1d4f9232bc39694506533c646",
+    "M2_original": "fbc585d712e6f0228c1983e082e501ec06c7f4e883b5bda25cde3e40510f1a3e"
+  },
+  "training_not_modified": true
+}

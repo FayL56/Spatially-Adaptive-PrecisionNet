@@ -1,0 +1,27 @@
+{
+  "M2_holdout": {
+    "kind": "adaptive",
+    "checkpoint": "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\strategy2\\analysis\\M2_holdout_review_20261208\\snapshot\\best_model.pt",
+    "description": "Frozen best-so-far epoch 297; completed 297/300; selected only on seen0 loss; provisional=True"
+  },
+  "B0": {
+    "checkpoint": "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\finetune\\saved_data\\finetuned_20261030_probe3\\model.pt",
+    "kind": "baseline",
+    "description": "Shared original B0; original exposure to all 25 PSFs."
+  },
+  "B1": {
+    "checkpoint": "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\ELEC576\\runs\\b1_mix50\\best_model.pt",
+    "kind": "baseline",
+    "description": "B1 mix50, lowest seen-position validation-loss checkpoint; mixed-depth training."
+  },
+  "M1": {
+    "checkpoint": "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\ELEC576\\runs\\m1_mix50_jit\\best_model.pt",
+    "kind": "m1",
+    "description": "M1 mix50+jitter, lowest seen-position validation-loss checkpoint; differs from author curve-selected epoch44; mixed-depth training."
+  },
+  "M2_original": {
+    "checkpoint": "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\strategy2\\saved_data\\method2_adaptive_new\\model.pt",
+    "kind": "adaptive",
+    "description": "Prior M2, random initialization, all25 positions, 300 epochs; descriptive comparison only."
+  }
+}

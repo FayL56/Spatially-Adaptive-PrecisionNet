@@ -1,0 +1,9 @@
+{
+  "Original": "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\strategy2",
+  "Backup": "C:\\Users\\fayl\\PV_V2_calib\\PV_v2\\ELEC576_project\\finetune\\ELEC576\\M2_backup_before_position_holdout",
+  "FileCount": 164,
+  "SHA256Verified": true,
+  "GitRepository": false,
+  "GitNote": "git rev-parse and git status reported not a git repository",
+  "CheckpointLoadAndOutputVerification": "Deferred to explicit prepare phase: user requested editing only, do not execute models."
+}
